@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>موقعي المتكامل — قالب منسق</title>
+    <meta name="description" content="قالب موقع ويب منسق باحتراف، كود نظيف، تصميم متجاوب وألوان متوازنة." />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet" />
+
+    <style>
+      :root {
+        --bg: #0f172a;
+        --bg-soft: #1e293b;
+        --text: #e2e8f0;
+        --muted: #94a3b8;
+        --accent: #0ea5e9;
+        --accent-2: #6366f1;
+        --radius: 12px;
+        color-scheme: dark;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        font-family: 'Inter', sans-serif;
+        background: var(--bg);
+        color: var(--text);
+        line-height: 1.6;
+      }
+
+      .container {
+        max-width: 1100px;
+        margin: auto;
+        padding: 20px;
+      }
+
+      header {
+        position: sticky;
+        top: 10px;
+        background: rgba(255, 255, 255, 0.03);
+        padding: 10px;
+        border-radius: var(--radius);
+        backdrop-filter: blur(6px);
+        z-index: 50;
+      }
+
+      nav ul {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        display: flex;
+        gap: 12px;
+      }
+
+      nav a {
+        color: var(--muted);
+        text-decoration: none;
+        padding: 8px 12px;
+        border-radius: 8px;
+        transition: 0.2s;
+      }
+
+      nav a:hover {
+        background: var(--bg-soft);
+        color: white;
+      }
+
+      .cta {
+        background: linear-gradient(90deg, var(--accent), var(--accent-2));
+        color: #001;
+        font-weight: bold;
+      }
+
+      .hero {
+        margin-top: 40px;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 20px;
+      }
+
+      .card {
+        background: var(--bg-soft);
+        padding: 16px;
+        border-radius: var(--radius);
+      }
+
+      .portfolio-grid,
+      .grid-3 {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+        gap: 16px;
+      }
+
+      form input,
+      form textarea,
+      form select {
+        width: 100%;
+        padding: 10px;
+        background: #0f1a2e;
+        border: 1px solid #243556;
+        color: white;
+        border-radius: 8px;
+      }
+
+      button.btn {
+        padding: 10px 20px;
+        background: linear-gradient(90deg, var(--accent), var(--accent-2));
+        border: none;
+        border-radius: 10px;
+        cursor: pointer;
+        color: black;
+        font-weight: bold;
+      }
+    </style>
+  </head>
+
+  <body>
+    <header class="container">
+      <nav>
+        <ul>
+          <li><a href="#home">الرئيسية</a></li>
+          <li><a href="#services">الخدمات</a></li>
+          <li><a href="#work">الأعمال</a></li>
+          <li><a href="#about">من نحن</a></li>
+          <li><a href="#contact" class="cta">اتصل بنا</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="container">
+      <section id="home" class="hero">
+        <div>
+          <h1>موقع حديث— جاهز للتخصيص</h1>
+          <p>قالب نظيف ومنسق بعناية، قابل للتعديل والتطوير بسهولة.</p>
+        </div>
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1520975914232-9c0b1c1c3aa1?q=80" style="width:100%; border-radius:8px;" />
+        </div>
+      </section>
+
+      <section id="services" style="margin-top:40px;">
+        <h2>الخدمات</h2>
+        <div class="grid-3">
+          <div class="card"><h3>تصميم</h3><p>تصميم واجهات حديثة محترفة.</p></div>
+          <div class="card"><h3>تطوير</h3><p>برمجة مواقع سريعة وآمنة.</p></div>
+          <div class="card"><h3>تحسين</h3><p>رفع أداء الموقع وتحسين التجربة.</p></div>
+        </div>
+      </section>
+
+      <section id="work" style="margin-top:40px;">
+        <h2>معرض الأعمال</h2>
+        <div class="portfolio-grid">
+          <img src="https://images.unsplash.com/photo-1509395176047-4a66953fd231?q=80" style="width:100%; border-radius:10px;" />
+          <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80" style="width:100%; border-radius:10px;" />
+          <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80" style="width:100%; border-radius:10px;" />
+        </div>
+      </section>
+
+      <section id="about" style="margin-top:40px;">
+        <h2>من نحن</h2>
+        <div class="card">
+          <p>فريق متخصص في تصميم وتطوير المواقع، نقدم حلولًا رقمية حديثة وفعالة.</p>
+        </div>
+      </section>
+
+      <section id="contact" style="margin-top:40px;">
+        <h2>اتصل بنا</h2>
+        <div class="card">
+          <form>
+            <label>الاسم</label>
+            <input type="text" />
+
+            <label>البريد الإلكتروني</label>
+            <input type="email" />
+
+            <label>الخدمة</label>
+            <select><option>تصميم</option><option>تطوير</option><option>صيانة</option></select>
+
+            <label>الرسالة</label>
+            <textarea rows="4"></textarea>
+
+            <button class="btn">إرسال</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="container" style="margin-top:30px; color:var(--muted);">
+      © 2025 — جميع الحقوق محفوظة
+    </footer>
+  </body>
+</html>
